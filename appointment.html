@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book an appointment with MindBody Wellness">
+    <title>Book Appointment - MindBody Wellness</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>MindBody Wellness</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="doctors.html">Our Doctors</a></li>
+                <li><a href="appointment.html" class="active">Book Appointment</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="login.html" class="login-btn">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="appointment-section">
+            <div class="container">
+                <h2>Book Your Appointment</h2>
+                <p class="subtitle">Take the first step towards better health</p>
+
+                <div class="appointment-container">
+                    <form id="appointment-form" class="appointment-form" novalidate>
+                        <fieldset>
+                            <legend>Personal Information</legend>
+                            
+                            <div class="form-group">
+                                <label for="fullname">Full Name: <span class="required">*</span></label>
+                                <input type="text" id="fullname" name="fullname" required aria-required="true" aria-describedby="fullname-error">
+                                <span class="error-message" id="fullname-error" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address: <span class="required">*</span></label>
+                                <input type="email" id="email" name="email" required aria-required="true" aria-describedby="email-error">
+                                <span class="error-message" id="email-error" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number: <span class="required">*</span></label>
+                                <input type="tel" id="phone" name="phone" required aria-required="true" aria-describedby="phone-error" placeholder="123-456-7890">
+                                <span class="error-message" id="phone-error" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="age">Age: <span class="required">*</span></label>
+                                <input type="number" id="age" name="age" min="1" max="120" required aria-required="true" aria-describedby="age-error">
+                                <span class="error-message" id="age-error" role="alert"></span>
+                            </div>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>Appointment Details</legend>
+
+                            <div class="form-group">
+                                <label for="doctor">Select Doctor: <span class="required">*</span></label>
+                                <select id="doctor" name="doctor" required aria-required="true" aria-describedby="doctor-error">
+                                    <option value="">-- Please Select --</option>
+                                    <option value="Dr. Sarah Johnson">Dr. Sarah Johnson - Clinical Psychologist</option>
+                                    <option value="Dr. Michael Chen">Dr. Michael Chen - Psychiatrist</option>
+                                    <option value="Dr. Emily Rodriguez">Dr. Emily Rodriguez - Licensed Therapist</option>
+                                    <option value="Dr. James Williams">Dr. James Williams - Wellness Coach</option>
+                                </select>
+                                <span class="error-message" id="doctor-error" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="appointment-date">Preferred Date: <span class="required">*</span></label>
+                                <input type="date" id="appointment-date" name="appointment-date" required aria-required="true" aria-describedby="date-error">
+                                <span class="error-message" id="date-error" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="appointment-time">Preferred Time: <span class="required">*</span></label>
+                                <select id="appointment-time" name="appointment-time" required aria-required="true" aria-describedby="time-error">
+                                    <option value="">-- Please Select --</option>
+                                    <option value="09:00">09:00 AM</option>
+                                    <option value="10:00">10:00 AM</option>
+                                    <option value="11:00">11:00 AM</option>
+                                    <option value="12:00">12:00 PM</option>
+                                    <option value="13:00">01:00 PM</option>
+                                    <option value="14:00">02:00 PM</option>
+                                    <option value="15:00">03:00 PM</option>
+                                    <option value="16:00">04:00 PM</option>
+                                    <option value="17:00">05:00 PM</option>
+                                </select>
+                                <span class="error-message" id="time-error" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="service">Type of Service: <span class="required">*</span></label>
+                                <select id="service" name="service" required aria-required="true" aria-describedby="service-error">
+                                    <option value="">-- Please Select --</option>
+                                    <option value="Mental Health Consultation">Mental Health Consultation</option>
+                                    <option value="Physical Wellness Assessment">Physical Wellness Assessment</option>
+                                    <option value="Therapy Session">Therapy Session</option>
+                                    <option value="Nutrition Counseling">Nutrition Counseling</option>
+                                    <option value="Group Therapy">Group Therapy</option>
+                                    <option value="Meditation & Mindfulness">Meditation & Mindfulness</option>
+                                </select>
+                                <span class="error-message" id="service-error" role="alert"></span>
+                            </div>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>Additional Information</legend>
+
+                            <div class="form-group">
+                                <label>Have you visited us before?</label>
+                                <div class="radio-group">
+                                    <label class="radio-label">
+                                        <input type="radio" name="previous-visit" value="yes" checked> Yes
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="previous-visit" value="no"> No
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="concerns">Brief Description of Concerns:</label>
+                                <textarea id="concerns" name="concerns" rows="4" aria-describedby="concerns-help" placeholder="Please share any specific concerns or goals for your appointment..."></textarea>
+                                <span class="help-text" id="concerns-help">Optional: This helps us prepare for your visit</span>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="consent" name="consent" required aria-required="true" aria-describedby="consent-error">
+                                    I consent to the collection and use of my personal information <span class="required">*</span>
+                                </label>
+                                <span class="error-message" id="consent-error" role="alert"></span>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="reminders" name="reminders">
+                                    I would like to receive appointment reminders via email
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <div class="form-actions">
+                            <button type="submit" class="submit-btn">Book Appointment</button>
+                            <button type="reset" class="reset-btn">Clear Form</button>
+                        </div>
+                    </form>
+
+                    <div id="appointments-list" class="appointments-list">
+                        <h3>Your Booked Appointments</h3>
+                        <div id="appointments-container"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 MindBody Wellness. All rights reserved.</p>
+            <p>Mental Health Helpline: 1-800-WELLNESS</p>
+        </div>
+    </footer>
+
+    <script src="js/appointment.js"></script>
+</body>
+</html>

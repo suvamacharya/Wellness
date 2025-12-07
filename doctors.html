@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meet our experienced team of mental health professionals">
+    <title>Our Doctors - MindBody Wellness</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>MindBody Wellness</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="doctors.html" class="active">Our Doctors</a></li>
+                <li><a href="appointment.html">Book Appointment</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="login.html" class="login-btn">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="doctors-hero">
+            <div class="container">
+                <h2>Meet Our Expert Team</h2>
+                <p class="subtitle">Experienced Professionals Dedicated to Your Wellbeing</p>
+            </div>
+        </section>
+
+        <section class="doctors-grid-section">
+            <div class="container">
+                <div class="doctors-grid">
+                    <div class="doctor-card">
+                        <div class="doctor-image">
+                            <div class="doctor-placeholder">SJ</div>
+                        </div>
+                        <h3>Dr. Sarah Johnson</h3>
+                        <p class="specialty">Clinical Psychologist</p>
+                        <p class="qualifications">Ph.D. in Clinical Psychology, 15 years experience</p>
+                        <button class="view-details-btn" data-doctor="sarah">View Details</button>
+                        <div class="doctor-details" id="details-sarah">
+                            <h4>Specializations:</h4>
+                            <ul>
+                                <li>Anxiety and Depression</li>
+                                <li>Cognitive Behavioral Therapy</li>
+                                <li>Trauma Recovery</li>
+                            </ul>
+                            <h4>Patient Reviews:</h4>
+                            <div class="review">
+                                <p>"Dr. Johnson helped me overcome my anxiety. She's incredibly understanding and professional." - <em>Emily R.</em></p>
+                                <div class="rating">⭐⭐⭐⭐⭐</div>
+                            </div>
+                            <div class="review">
+                                <p>"Best therapist I've ever worked with. Highly recommend!" - <em>Michael T.</em></p>
+                                <div class="rating">⭐⭐⭐⭐⭐</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="doctor-card">
+                        <div class="doctor-image">
+                            <div class="doctor-placeholder">MC</div>
+                        </div>
+                        <h3>Dr. Michael Chen</h3>
+                        <p class="specialty">Psychiatrist</p>
+                        <p class="qualifications">M.D., Board Certified, 12 years experience</p>
+                        <button class="view-details-btn" data-doctor="michael">View Details</button>
+                        <div class="doctor-details" id="details-michael">
+                            <h4>Specializations:</h4>
+                            <ul>
+                                <li>Mood Disorders</li>
+                                <li>ADHD and Focus Issues</li>
+                                <li>Medication Management</li>
+                            </ul>
+                            <h4>Patient Reviews:</h4>
+                            <div class="review">
+                                <p>"Dr. Chen takes time to listen and explains everything clearly. Very knowledgeable." - <em>Lisa M.</em></p>
+                                <div class="rating">⭐⭐⭐⭐⭐</div>
+                            </div>
+                            <div class="review">
+                                <p>"Professional and caring. Made a real difference in my treatment." - <em>James K.</em></p>
+                                <div class="rating">⭐⭐⭐⭐⭐</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="doctor-card">
+                        <div class="doctor-image">
+                            <div class="doctor-placeholder">ER</div>
+                        </div>
+                        <h3>Dr. Emily Rodriguez</h3>
+                        <p class="specialty">Licensed Therapist</p>
+                        <p class="qualifications">M.A. in Counseling Psychology, 10 years experience</p>
+                        <button class="view-details-btn" data-doctor="emily">View Details</button>
+                        <div class="doctor-details" id="details-emily">
+                            <h4>Specializations:</h4>
+                            <ul>
+                                <li>Family Therapy</li>
+                                <li>Relationship Counseling</li>
+                                <li>Stress Management</li>
+                            </ul>
+                            <h4>Patient Reviews:</h4>
+                            <div class="review">
+                                <p>"Dr. Rodriguez saved our marriage. Her approach is practical and compassionate." - <em>David & Anna P.</em></p>
+                                <div class="rating">⭐⭐⭐⭐⭐</div>
+                            </div>
+                            <div class="review">
+                                <p>"Excellent at helping families communicate better." - <em>Sarah W.</em></p>
+                                <div class="rating">⭐⭐⭐⭐⭐</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="doctor-card">
+                        <div class="doctor-image">
+                            <div class="doctor-placeholder">JW</div>
+                        </div>
+                        <h3>Dr. James Williams</h3>
+                        <p class="specialty">Wellness Coach</p>
+                        <p class="qualifications">Ph.D. in Health Psychology, Certified Nutritionist</p>
+                        <button class="view-details-btn" data-doctor="james">View Details</button>
+                        <div class="doctor-details" id="details-james">
+                            <h4>Specializations:</h4>
+                            <ul>
+                                <li>Physical Fitness Programs</li>
+                                <li>Nutrition and Diet Planning</li>
+                                <li>Holistic Wellness</li>
+                            </ul>
+                            <h4>Patient Reviews:</h4>
+                            <div class="review">
+                                <p>"Dr. Williams helped me create a sustainable healthy lifestyle. Lost 30 pounds!" - <em>Robert S.</em></p>
+                                <div class="rating">⭐⭐⭐⭐⭐</div>
+                            </div>
+                            <div class="review">
+                                <p>"Great motivation and practical advice. Feel better than ever!" - <em>Jennifer L.</em></p>
+                                <div class="rating">⭐⭐⭐⭐⭐</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 MindBody Wellness. All rights reserved.</p>
+            <p>Mental Health Helpline: 1-800-WELLNESS</p>
+        </div>
+    </footer>
+
+    <script src="js/doctors.js"></script>
+</body>
+</html>
